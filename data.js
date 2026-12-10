@@ -461,6 +461,48 @@ window.QUINIELA = {
       ["Mario Zedan", "Chiefs,BROWNS,Packers,BUCCANEERS,Jaguars,Commanders,Lions,GIANTS,BRONCOS,Eagles,VIKINGS,Bills,Texans,Cowboys"],
       ["Stuardo Zimeri / Ian Zimeri", "Chiefs,BROWNS,SAINTS,BUCCANEERS,Jaguars,TITANS,Lions,49ers,BRONCOS,Eagles,VIKINGS,PATRIOTS,STEELERS,SEAHAWKS"],
       ["Willy Zaid / Guille Zaid", "Chiefs,BROWNS,Packers,BUCCANEERS,BEARS,Commanders,Lions,49ers,BRONCOS,CARDINALS,VIKINGS,Bills,STEELERS,SEAHAWKS"]
+    ],
+    respaldo: {corte:"final", juegos:[[17, 10, "post"], [10, 27, "post"], [33, 20, "post"], [20, 12, "post"], [27, 9, "post"], [20, 27, "post"], [20, 12, "post"], [33, 23, "post"], [41, 10, "post"], [38, 39, "post"], [30, 17, "post"], [24, 26, "post"], [10, 13, "post"], [36, 10, "post"]]}
+  },
+  14: {
+    juegos: [
+      {fav:"Vikings", ln:5.5, dog:"PATRIOTS", hora:"2026-12-11T01:15:00Z", rf:"9-3", rd:"7-5"},
+      {fav:"Bears", ln:16.5, dog:"DOLPHINS", hora:"2026-12-13T18:00:00Z", rf:"10-2", rd:"1-11"},
+      {fav:"BROWNS", ln:4.5, dog:"Falcons", hora:"2026-12-13T18:00:00Z", rf:"7-5", rd:"3-9"},
+      {fav:"Texans", ln:3.5, dog:"COMMANDERS", hora:"2026-12-13T18:00:00Z", rf:"5-7", rd:"5-6-1"},
+      {fav:"Broncos", ln:3.5, dog:"JETS", hora:"2026-12-13T18:00:00Z", rf:"9-3", rd:"4-8"},
+      {fav:"Chiefs", ln:1.5, dog:"BENGALS", hora:"2026-12-13T18:00:00Z", rf:"9-3", rd:"8-4"},
+      {fav:"EAGLES", ln:3.5, dog:"Colts", hora:"2026-12-13T18:00:00Z", rf:"4-8", rd:"3-9"},
+      {fav:"RAVENS", ln:2.5, dog:"Buccaneers", hora:"2026-12-13T18:00:00Z", rf:"4-8", rd:"4-8"},
+      {fav:"PANTHERS", ln:6.5, dog:"Saints", hora:"2026-12-13T18:00:00Z", rf:"6-6", rd:"3-9"},
+      {fav:"LIONS", ln:10.5, dog:"Titans", hora:"2026-12-13T18:00:00Z", rf:"9-3", rd:"2-10"},
+      {fav:"RAIDERS", ln:3.5, dog:"Chargers", hora:"2026-12-13T21:05:00Z", rf:"5-7", rd:"1-11"},
+      {fav:"SEAHAWKS", ln:7.5, dog:"Giants", hora:"2026-12-13T21:25:00Z", rf:"7-5", rd:"7-4-1"},
+      {fav:"49ERS", ln:4.5, dog:"Rams", hora:"2026-12-13T21:25:00Z", rf:"11-1", rd:"7-5"},
+      {fav:"Bills", ln:2.5, dog:"PACKERS", hora:"2026-12-14T01:20:00Z", rf:"10-2", rd:"7-5"},
+      {fav:"JAGUARS", ln:6.5, dog:"Steelers", hora:"2026-12-15T01:15:00Z", rf:"8-4", rd:"8-4"}
+    ],
+    participantes: [
+      ["Andrés De León", "Vikings,Bears,Falcons,COMMANDERS,JETS,Chiefs,Colts,Buccaneers,Saints,Titans,RAIDERS,Giants,49ERS,Bills,JAGUARS"],
+      ["Arturo Zimeri / Xavier Zimeri", "Vikings,Bears,BROWNS,Texans,Broncos,BENGALS,Colts,Buccaneers,PANTHERS,LIONS,RAIDERS,Giants,49ERS,Bills,Steelers"],
+      ["Carlos Noguera / Ignacio Noguera", "PATRIOTS,DOLPHINS,Falcons,COMMANDERS,JETS,Chiefs,Colts,Buccaneers,Saints,Titans,Chargers,Giants,49ERS,PACKERS,Steelers"],
+      ["Edgar Bran / Andrés Bran", "PATRIOTS,Bears,BROWNS,Texans,Broncos,Chiefs,EAGLES,Buccaneers,PANTHERS,Titans,RAIDERS,SEAHAWKS,49ERS,PACKERS,Steelers"],
+      ["Edgar Sarceño / Mario Zirion", "PATRIOTS,Bears,BROWNS,Texans,Broncos,Chiefs,EAGLES,Buccaneers,PANTHERS,LIONS,RAIDERS,Giants,49ERS,Bills,JAGUARS"],
+      ["Federico Zimeri", "PATRIOTS,DOLPHINS,BROWNS,Texans,Broncos,Chiefs,Colts,Buccaneers,PANTHERS,Titans,RAIDERS,Giants,49ERS,Bills,Steelers"],
+      ["Gerardo Villa e hijos", "PATRIOTS,DOLPHINS,BROWNS,COMMANDERS,Broncos,BENGALS,EAGLES,RAVENS,PANTHERS,LIONS,RAIDERS,Giants,49ERS,Bills,Steelers"],
+      ["German García / Carlos Abreu", "Vikings,Bears,BROWNS,COMMANDERS,Broncos,Chiefs,EAGLES,Buccaneers,PANTHERS,LIONS,RAIDERS,Giants,49ERS,Bills,Steelers"],
+      ["Gustavo Anzueto / Guille Anzueto", "Vikings,Bears,BROWNS,COMMANDERS,Broncos,BENGALS,EAGLES,RAVENS,PANTHERS,Titans,RAIDERS,Giants,49ERS,Bills,Steelers"],
+      ["J.C. Sandoval / J.C. Sandoval Jr.", "Vikings,DOLPHINS,BROWNS,Texans,JETS,Chiefs,EAGLES,RAVENS,PANTHERS,LIONS,Chargers,Giants,Rams,Bills,Steelers"],
+      ["Javier Arzú Pérez", "Vikings,Bears,BROWNS,Texans,Broncos,Chiefs,EAGLES,RAVENS,PANTHERS,Titans,RAIDERS,Giants,49ERS,Bills,JAGUARS"],
+      ["Joe Pasarelli / Everst Figueroa", "PATRIOTS,Bears,Falcons,COMMANDERS,JETS,Chiefs,Colts,Buccaneers,Saints,Titans,Chargers,Giants,49ERS,Bills,JAGUARS"],
+      ["José Gabriel Cummings", "PATRIOTS,DOLPHINS,BROWNS,COMMANDERS,Broncos,BENGALS,EAGLES,RAVENS,Saints,Titans,RAIDERS,SEAHAWKS,49ERS,Bills,Steelers"],
+      ["José Luis Contreras / Diego Contreras", "Vikings,Bears,BROWNS,COMMANDERS,Broncos,Chiefs,EAGLES,Buccaneers,PANTHERS,LIONS,RAIDERS,SEAHAWKS,49ERS,PACKERS,Steelers"],
+      ["José Porres", "Vikings,Bears,Falcons,Texans,JETS,BENGALS,EAGLES,Buccaneers,Saints,Titans,RAIDERS,Giants,Rams,Bills,JAGUARS"],
+      ["Luis Grazioso / Luigi Grazioso", "PATRIOTS,Bears,BROWNS,Texans,Broncos,Chiefs,Colts,Buccaneers,PANTHERS,Titans,Chargers,SEAHAWKS,49ERS,PACKERS,Steelers"],
+      ["Luis Herrera / Orlando Diab", "Vikings,DOLPHINS,BROWNS,Texans,JETS,Chiefs,Colts,Buccaneers,Saints,Titans,RAIDERS,SEAHAWKS,49ERS,PACKERS,JAGUARS"],
+      ["Mario Zedan", "PATRIOTS,DOLPHINS,BROWNS,Texans,Broncos,BENGALS,EAGLES,Buccaneers,Saints,Titans,RAIDERS,SEAHAWKS,Rams,PACKERS,Steelers"],
+      ["Stuardo Zimeri / Ian Zimeri", "Vikings,Bears,Falcons,COMMANDERS,JETS,Chiefs,Colts,Buccaneers,Saints,LIONS,Chargers,Giants,49ERS,Bills,Steelers"],
+      ["Willy Zaid / Guille Zaid", "Vikings,Bears,BROWNS,COMMANDERS,Broncos,BENGALS,Colts,RAVENS,PANTHERS,Titans,RAIDERS,SEAHAWKS,Rams,Bills,JAGUARS"]
     ]
   }
   }
